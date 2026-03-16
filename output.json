@@ -1,0 +1,432 @@
+[
+    {
+        "room_id": "1024436874",
+        "room_Name": "Superior Twin",
+        "room_Img": [
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-c6aee54f9578f0889da394faf26a950f.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-7222c04fd0b4856eb9bd1d9b15180d08.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-57b704c6d627d461ee3ae2e9ed760fa9.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-e54b1c1a6f4f5c3362cf14c375f370ed.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-d8ad7d26d7a371f5e62104e56e2702a5.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-95bddfe9a7bec02861bf0be3010fdd62.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-cc98a733fb20885dedeb943570f777b6.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-a1c0e407aec94c03a77eead7191f1fa1.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-c978fc9cd4e0274d007666b6d14d09a1.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/dgXfoyh24ryQLRcGq00cIdKHRmotrWLNlvG-TxlcLxGkiDwaUSggleJNPRgIHCX6/hotel/asset/10014386-03e40a8e4137db07a65441892677e60d.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-0c918487c085489a8d13abc582b021b7.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/dgXfoyh24ryQLRcGq00cIdKHRmotrWLNlvG-TxlcLxGkiDwaUSggleJNPRgIHCX6/hotel/asset/10014386-b01563a346923350475a07df0924e210.jpeg?tr=q-40,w-519,h-390&_src=imagekit"
+        ],
+        "room_Description": "Superior Twin",
+        "amenities": [
+            "Air conditioning",
+            "Minibar",
+            "Blackout curtains",
+            "Television",
+            "Desk",
+            "Balcony / terrace",
+            "Separate dining area"
+        ],
+        "room_highlight": [
+            {
+                "name": "Shower",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451958285-43836c7e0f5321b394371359084fbb6b.png?tr=q-75",
+                "type": "SHOWER"
+            },
+            {
+                "name": "Balcony / terrace",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2018/08/13/1534147373188-9497feecd14858865cc5a7e42d79da3f.png",
+                "type": "BALCONY_TERRACE"
+            },
+            {
+                "name": "Separate dining area",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451969110-70154e35f29020f1f43a5964a862a1f4.png?tr=q-75",
+                "type": "SEPARATE_DINING_AREA"
+            },
+            {
+                "name": "Air conditioning",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2018/08/13/1534147303404-6f86a86f6f3621d3c9954aeb5b87aa7a.png",
+                "type": "AIR_CONDITIONING"
+            },
+            {
+                "name": "Free WiFi",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2017/07/03/1499074907339-167ab1c703e9100584e4f979155df755.png",
+                "type": "INTERNET_ACCESS_WIFI_COMPLIMENTARY"
+            }
+        ],
+        "bedtype": 2,
+        "room_size_display": {
+            "size": 28.0,
+            "unit": "m²"
+        },
+        "room_Occupancy": 2,
+        "is_breakfastIncluded": false,
+        "prices": {
+            "base": 1640.0,
+            "fees": 0.0,
+            "taxes": 290.0,
+            "currency": "THB"
+        }
+    },
+    {
+        "room_id": "1024436866",
+        "room_Name": "Superior Double",
+        "room_Img": [
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-45d5c665b2e5d5b3a4ad7f998bcf721e.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-e1e2abe1276ec3154ef987ec25c7ec2d.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-30fe074bddbea75e195d06e7030e95f7.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-aacf1bbb4739e43c08d75e4615c80de6.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-6dd8aecc9a32fd673f565c7a38d2b817.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-80a78f578de5fc34962af8e6445c77e2.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-4da3c1939f40ff2b7b419b701f329334.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-60cb1715e4b55c51dffc6e3dd03e9082.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-0db5a15e126782dac50a49ac8eaaf66d.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-eb4c49e8f216d73fee2aebd1553ac331.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-280576776ac9a9f78e0083cb6a5dc612.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-5cdcf7f4d2cd653370fefc39030b03a3.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/dgXfoyh24ryQLRcGq00cIdKHRmotrWLNlvG-TxlcLxGkiDwaUSggleJNPRgIHCX6/hotel/asset/10014386-03e40a8e4137db07a65441892677e60d.jpeg?tr=q-40,w-519,h-390&_src=imagekit"
+        ],
+        "room_Description": "Superior Double",
+        "amenities": [
+            "Air conditioning",
+            "Minibar",
+            "Blackout curtains",
+            "Television",
+            "Desk",
+            "Balcony / terrace",
+            "Separate dining area"
+        ],
+        "room_highlight": [
+            {
+                "name": "Shower",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451958285-43836c7e0f5321b394371359084fbb6b.png?tr=q-75",
+                "type": "SHOWER"
+            },
+            {
+                "name": "Balcony / terrace",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2018/08/13/1534147373188-9497feecd14858865cc5a7e42d79da3f.png",
+                "type": "BALCONY_TERRACE"
+            },
+            {
+                "name": "Separate dining area",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451969110-70154e35f29020f1f43a5964a862a1f4.png?tr=q-75",
+                "type": "SEPARATE_DINING_AREA"
+            },
+            {
+                "name": "Air conditioning",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2018/08/13/1534147303404-6f86a86f6f3621d3c9954aeb5b87aa7a.png",
+                "type": "AIR_CONDITIONING"
+            },
+            {
+                "name": "Free WiFi",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2017/07/03/1499074907339-167ab1c703e9100584e4f979155df755.png",
+                "type": "INTERNET_ACCESS_WIFI_COMPLIMENTARY"
+            }
+        ],
+        "bedtype": 1,
+        "room_size_display": {
+            "size": 28.0,
+            "unit": "m²"
+        },
+        "room_Occupancy": 2,
+        "is_breakfastIncluded": false,
+        "prices": {
+            "base": 1713.0,
+            "fees": 0.0,
+            "taxes": 303.0,
+            "currency": "THB"
+        }
+    },
+    {
+        "room_id": "1024436870",
+        "room_Name": "Premiere Deluxe Double",
+        "room_Img": [
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-db87be2bd3f5a48a2076794b2eb9799d.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-c6614a57271a4fd429164e2fb85e6599.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-14f8ae39084ea61cff9bbf9c3d63a259.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-8c4f794316be629f4afcc2ad1915fed5.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-124cbb1c53e37608ab09e2f807932aec.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-c8fb73a1c41ab234c654644447a78e54.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-aee48a75f11d8d0d04411ca343e99597.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-690e93a6ba4b96a04600a19367db332a.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-739c0bb270c2a8d59a67f444228c2ce7.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-cc990e0d132c1c7de2b6280589abe296.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-47d202fc301dc774c78603ed1b4ce494.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-70b5bd8049e4c928f5a45b2b5fd4a6cf.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-51f756e579ed134a059f5e1485a8c1f5.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-ef5006ee7d488394acac00fd5a82cf88.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-f81887d6f7573665aa090cb65ceb8c51.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-5644df052ada3c361bc71d6951078003.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-d1472bcc6e0d76d6941e1d17997444b3.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/dgXfoyh24ryQLRcGq00cIdKHRmotrWLNlvG-TxlcLxGkiDwaUSggleJNPRgIHCX6/hotel/asset/10014386-03e40a8e4137db07a65441892677e60d.jpeg?tr=q-40,w-519,h-390&_src=imagekit"
+        ],
+        "room_Description": "Premiere Deluxe Double",
+        "amenities": [
+            "Air conditioning",
+            "Minibar",
+            "Blackout curtains",
+            "Television",
+            "Desk",
+            "Separate dining area"
+        ],
+        "room_highlight": [
+            {
+                "name": "Shower",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451958285-43836c7e0f5321b394371359084fbb6b.png?tr=q-75",
+                "type": "SHOWER"
+            },
+            {
+                "name": "Separate dining area",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451969110-70154e35f29020f1f43a5964a862a1f4.png?tr=q-75",
+                "type": "SEPARATE_DINING_AREA"
+            },
+            {
+                "name": "Air conditioning",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2018/08/13/1534147303404-6f86a86f6f3621d3c9954aeb5b87aa7a.png",
+                "type": "AIR_CONDITIONING"
+            },
+            {
+                "name": "Free WiFi",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2017/07/03/1499074907339-167ab1c703e9100584e4f979155df755.png",
+                "type": "INTERNET_ACCESS_WIFI_COMPLIMENTARY"
+            }
+        ],
+        "bedtype": 1,
+        "room_size_display": {
+            "size": 28.0,
+            "unit": "m²"
+        },
+        "room_Occupancy": 2,
+        "is_breakfastIncluded": false,
+        "prices": {
+            "base": 1882.0,
+            "fees": 0.0,
+            "taxes": 333.0,
+            "currency": "THB"
+        }
+    },
+    {
+        "room_id": "1024436867",
+        "room_Name": "Superior Triple",
+        "room_Img": [
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-e455e9c043fe113197901237e6070afe.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-8f474648acbe79cc29bdc25cc947723f.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-5a0392d710e13a1db250995f1b464736.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-342f6da46036a08c0cd554c30a19c03f.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-2abdfd1323f8b31037bce12e0d730032.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-d1ec8b1521bc036603035674922cf045.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-a1c3d86dd24eb2b1e52a81750c69fa72.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-c7b88461e845c14dcc24e149f134b6af.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-7be7da444cecd3957e2051a2bf8f4415.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-d72c9953d1b8e59c0f533a5e1aa86896.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-8275e8b3459d135b55f014ec0ae9b1a4.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-b2d28c4ad928ad2241750dd0ecda2953.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-150f01c6ec2852d4bda6c455def560e6.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-ba1f72db1a2cd2909418cac4931f22b3.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-4f9f1a6df8203544acb9e0d1bc4081eb.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-b0a7d7d398a59b5009a39a1d9d2d25e2.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-403f60d5c4368f4888eddbf967b45747.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-e5f6940b17f083ce564b01193ad5f028.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-755c09f6dc26807d4535cc5a8cf4cffb.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-4f74e969107e7fb3ef1096416e4eba1d.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-a9371fe11e1dc82c6f4755dee125e036.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-225641ac0b0b7d16c1ff64e1893858ae.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-d835be6bc6a4de5787130d2005f2b3e8.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-ff23d08588127f240d03ac36bc742789.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-37e9af43081051684ed7f979c40847c4.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-c9db47491868c5e126e7d4f32f2cbd0b.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-0e8b4c46b1f86f447c353ca55b2257bf.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-70e605f0c196492f83037b424c31ee69.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-9b31167e3734751cd9bbe3c2a21ec40a.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-0aba02938cf0f8172081f3b50efe617a.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-7d0447c174c87900a206049cbe0006fd.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-614ca6de56ad15eaf6a0d0b78b4adc9b.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-aa768b45dddcfac65e066e391b0170f0.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-e0eb7adc5e6c8c2b1c7c336d9530ab85.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-2502c51a475154868ec604cc13de5561.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-4d604e405354f41e6401d4d6f7f7f1e1.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-80232d752d749107953fa6c797e6575a.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-746681601af8b1ec56aea37f8fc89fef.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-5eb01ce7acd3a6164861e233de8aabfa.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-a6903f0f0684163f161ae2ba1f619045.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-669bac83f12689790076366820ccec12.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-59d8959158c96d08b09e87f5fb44f77b.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-61f6c1f53eb8311fe0a56885cc9cc78f.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-3b89b110bb534d34aff8216a7202e51c.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-f4b5eee03b5f46df364549623d5dcaf9.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-76f6ed507a79b7878e364807842fea1a.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-fb2c2a177b82b998ef8d86d557a0c2c0.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-d38cccc6a0669bbf0bfa184949809c02.jpeg?tr=q-40,w-519,h-390&_src=imagekit"
+        ],
+        "room_Description": "Superior Triple",
+        "amenities": [
+            "Air conditioning",
+            "Minibar",
+            "Television",
+            "Desk",
+            "Separate dining area"
+        ],
+        "room_highlight": [
+            {
+                "name": "Shower",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451958285-43836c7e0f5321b394371359084fbb6b.png?tr=q-75",
+                "type": "SHOWER"
+            },
+            {
+                "name": "Separate dining area",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451969110-70154e35f29020f1f43a5964a862a1f4.png?tr=q-75",
+                "type": "SEPARATE_DINING_AREA"
+            },
+            {
+                "name": "Air conditioning",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2018/08/13/1534147303404-6f86a86f6f3621d3c9954aeb5b87aa7a.png",
+                "type": "AIR_CONDITIONING"
+            },
+            {
+                "name": "Free WiFi",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2017/07/03/1499074907339-167ab1c703e9100584e4f979155df755.png",
+                "type": "INTERNET_ACCESS_WIFI_COMPLIMENTARY"
+            }
+        ],
+        "bedtype": 3,
+        "room_size_display": {
+            "size": 30.0,
+            "unit": "m²"
+        },
+        "room_Occupancy": 3,
+        "is_breakfastIncluded": false,
+        "prices": {
+            "base": 2029.0,
+            "fees": 0.0,
+            "taxes": 359.0,
+            "currency": "THB"
+        }
+    },
+    {
+        "room_id": "1024436871",
+        "room_Name": "Suite",
+        "room_Img": [
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-2e89ec15ec1b2c02a68360563e17aae9.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-9f29416478a46782cc8d7a904869c40e.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-ad2490cbc22203a309f7071a5d69f9e3.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-24873eb8c7115e3f495aa7cd7c305abd.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-b2b3a99d0663b461ee4be88f77cbe0a4.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-70bc995bd5363c249f77906ec969671f.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-361e996a53cc01359f8e3c82122b769a.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-e8251403861ea8f068b3956953fd4e93.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-c64b600c3cabc2ca15d86123e4d93685.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-210ce48d79ec06201be3e7a2a60391de.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-f0e71653f28e829697440d82f9a84e1e.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-8f7d77b82f1b2098fd8596aac00d2bea.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-7f68a3cffd0cab0d38ef109c8bb64cb8.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-dea9b1fc26b06a8b13fa98c420cd9114.jpeg?tr=q-40,w-519,h-390&_src=imagekit"
+        ],
+        "room_Description": "Suite",
+        "amenities": [
+            "Air conditioning",
+            "Minibar",
+            "Blackout curtains",
+            "Television",
+            "Desk",
+            "Separate dining area"
+        ],
+        "room_highlight": [
+            {
+                "name": "Shower",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451958285-43836c7e0f5321b394371359084fbb6b.png?tr=q-75",
+                "type": "SHOWER"
+            },
+            {
+                "name": "Separate dining area",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451969110-70154e35f29020f1f43a5964a862a1f4.png?tr=q-75",
+                "type": "SEPARATE_DINING_AREA"
+            },
+            {
+                "name": "Air conditioning",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2018/08/13/1534147303404-6f86a86f6f3621d3c9954aeb5b87aa7a.png",
+                "type": "AIR_CONDITIONING"
+            },
+            {
+                "name": "Free WiFi",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2017/07/03/1499074907339-167ab1c703e9100584e4f979155df755.png",
+                "type": "INTERNET_ACCESS_WIFI_COMPLIMENTARY"
+            }
+        ],
+        "bedtype": 1,
+        "room_size_display": {
+            "size": 58.0,
+            "unit": "m²"
+        },
+        "room_Occupancy": 2,
+        "is_breakfastIncluded": false,
+        "prices": {
+            "base": 2434.0,
+            "fees": 0.0,
+            "taxes": 430.0,
+            "currency": "THB"
+        }
+    },
+    {
+        "room_id": "1024436872",
+        "room_Name": "Executive Suite",
+        "room_Img": [
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-d0818190bb135cc3a5cece143cd86bac.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-b40a1943c387077061197175f93217d4.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-0b5088f7c07f0511199b80fbe20fceba.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-6e8b90b20748867b2a8c1ca8acb7be7a.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-65ed68b23578ef48b3341f291064f5cf.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-0c83a72800c66a0146427ddb01ee82cc.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-127f895313736f684c45d0ea0a50e272.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-fc6aae2ddb419aa81b14866ac936fe60.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-1dd078a77666675cd7bd09c3a72f813f.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-7a4025ff1cfaec49834f5b505fb67dd7.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-8e2eb250f528d3f8c81a18c3044c25d4.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-2b8b05652a39cacb9f476082cf01dbb4.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/dgXfoyh24ryQLRcGq00cIdKHRmotrWLNlvG-TxlcLxGkiDwaUSggleJNPRgIHCX6/hotel/asset/10014386-03e40a8e4137db07a65441892677e60d.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-932897d003fc44ca91c264c8101c1ecf.jpeg?tr=q-40,w-519,h-390&_src=imagekit",
+            "https://ik.imagekit.io/tvlk/generic-asset/Ixf4aptF5N2Qdfmh4fGGYhTN274kJXuNMkUAzpL5HuD9jzSxIGG5kZNhhHY-p7nw/hotel/asset/10014386-7c73fc8c87cc56ff676c6e7549885c6a.jpeg?tr=q-40,w-519,h-390&_src=imagekit"
+        ],
+        "room_Description": "Executive Suite",
+        "amenities": [
+            "Air conditioning",
+            "Minibar",
+            "Television",
+            "Desk",
+            "Separate dining area"
+        ],
+        "room_highlight": [
+            {
+                "name": "Shower",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451958285-43836c7e0f5321b394371359084fbb6b.png?tr=q-75",
+                "type": "SHOWER"
+            },
+            {
+                "name": "Separate dining area",
+                "iconUrl": "https://ik.imagekit.io/tvlk/image/imageResource/2023/07/27/1690451969110-70154e35f29020f1f43a5964a862a1f4.png?tr=q-75",
+                "type": "SEPARATE_DINING_AREA"
+            },
+            {
+                "name": "Air conditioning",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2018/08/13/1534147303404-6f86a86f6f3621d3c9954aeb5b87aa7a.png",
+                "type": "AIR_CONDITIONING"
+            },
+            {
+                "name": "Free WiFi",
+                "iconUrl": "https://s3-ap-southeast-1.amazonaws.com/cntres-assets-ap-southeast-1-250226768838-cf675839782fd369/imageResource/2017/07/03/1499074907339-167ab1c703e9100584e4f979155df755.png",
+                "type": "INTERNET_ACCESS_WIFI_COMPLIMENTARY"
+            }
+        ],
+        "bedtype": 1,
+        "room_size_display": {
+            "size": 40.0,
+            "unit": "m²"
+        },
+        "room_Occupancy": 2,
+        "is_breakfastIncluded": false,
+        "prices": {
+            "base": 2663.0,
+            "fees": 0.0,
+            "taxes": 471.0,
+            "currency": "THB"
+        }
+    }
+]

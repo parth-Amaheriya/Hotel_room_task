@@ -1,0 +1,12 @@
+room_id:str
+roomName:str
+roomImg:list
+roomDescription:str
+amenities:list
+room_highlight:list
+bedtype:int
+roomsize:float
+roomsizedisplay:dict{size:float,unit:str}
+roomOccupancy:int
+isbreakfastIncluded:bool
+prices:{base:float,fees:float,taxes:float,currency:str}
